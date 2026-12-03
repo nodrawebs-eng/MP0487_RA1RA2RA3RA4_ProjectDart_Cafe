@@ -1,6 +1,6 @@
 import 'dart:io'; // Required to capture user keyboard input via stdin
-import 'package:cafe_manager/src/internal.dart';
-import 'package:cafe_manager/src/constants.dart';
+import '../lib/src/constants.dart';
+import '../lib/src/internal.dart';
 
 void main() {
   // Initialize cafe data collections with coffee shop items and customers
